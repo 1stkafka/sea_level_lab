@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>바다가 높아져요! 해수면 상승 실험실</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230d6e8c'/><path d='M4 20q4-4 8 0t8 0 8 0v8H4z' fill='%23fff'/></svg>">
+<link rel="stylesheet" href="css/app.css">
+<link rel="modulepreload" href="js/vendor/three-0.188.0.js">
+</head>
+<body>
+<header id="top">
+  <h1>해수면 상승 실험실</h1>
+  <nav id="steps" aria-label="수업 단계"></nav>
+  <div id="who"></div>
+</header>
+<main id="page"></main>
+<section id="lab" hidden>
+  <div id="stage">
+    <canvas id="cv" aria-label="푸른시 3D 모형. 끌어서 돌리고, 물체를 누르면 설명이 나와요."></canvas>
+    <div id="flat" hidden></div>
+    <div id="labels" aria-hidden="true"></div>
+    <div id="hud"></div>
+    <div id="kid"></div>
+    <p id="note">보기 쉽게 높이를 크게 나타냈어요. 푸른시는 상상 속 도시예요.<span id="gasNote"><br><i class="dot"></i>온실가스 <i class="arr"></i>열의 움직임 (실제로는 보이지 않아요)</span></p>
+    <div id="view">
+      <button id="bHome" type="button">처음 시점</button>
+      <button id="bGas" type="button" aria-pressed="true">온실가스 보기</button>
+      <button id="bFlat" type="button" aria-pressed="false">간단 그림</button>
+    </div>
+    <div id="pop" role="status" hidden></div>
+  </div>
+  <div id="time"></div>
+  <aside id="side"></aside>
+</section>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<section id="print" aria-hidden="true"></section>
+<noscript>이 실험실은 자바스크립트를 켜야 볼 수 있어요. 선생님께 말씀드려요.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
